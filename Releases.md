@@ -46,7 +46,6 @@ If you are just starting to use the program, you can simply replace your My4S fo
 For existing users, it is sufficient to replace the following files: Start4s.js, MySelect3.js, MyComand3.js, as well as the following files located in the ..node_modules\ directory: MyDB.js, MyMETADATA.js, and MyGetSelect.js.
 
 ___________________________________________________________________________________________________________________________________________
-___________________________________________________________________________________________________________________________________________
 Attention!!
 The system has been migrated from Firebird 3.x to Firebird 5.x. The backup and restore process was completed successfully, with no issues encountered!
 If you are new to this project, please consult the provided documentation. If you already have existing projects based on Firebird 3,
@@ -54,8 +53,6 @@ perform a backup, install the latest version of Firebird 5.x (https://www.firebi
 and then restore your data in Firebird 5.x — you shouldn't encounter any issues! When installing version v2.0.0 (the Distrib_My4s_v2.zip distribution),
 please be careful not to accidentally overwrite any data you already have!
 ___________________________________________________________________________________________________________________________________________
-___________________________________________________________________________________________________________________________________________
-
 
 v2.0.0 – This version includes the complete "My4S" folder, which can be obtained from the v2.0.0 release. Many new features have been added, and
 minor bugs have been fixed. Please refer to the documentation (Help4s_en.pdf) for a step-by-step guide on how to launch the demo version of the program!
