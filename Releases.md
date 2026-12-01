@@ -1,58 +1,67 @@
-Here you'll find brief release descriptions.
+Здесь представлены краткие описания выпусков.
 
-Future releases will contain only the changed files from this release! If you have not changed anything in previous releases,
-then simply copy the My4S folder from the new version into the main My4S folder.
-If you have already made changes, check that your changes are included in the files of the new release. Otherwise you will overwrite your work! You cannot skip releases.
-Copy them one by one as they appear.
+В будущих выпусках будут содержаться только те файлы, которые были изменены по сравнению с текущей версией! Если вы не вносили никаких изменений в предыдущие версии,
+просто скопируйте папку My4S из новой версии в основную папку My4S.
+Если же вы уже вносили изменения, убедитесь, что они учтены в файлах нового выпуска. В противном случае вы можете перезаписать свою работу! Пропускать выпуски нельзя.
+Устанавливайте их последовательно, по мере выхода.
 
-v1.0.1 Changes in the file …/My4s/cf/Short.htm. In the ID_DB table, a new constant type was added.
-The constant must describe the value of the constant; it can be a number, a string, or a JSON string that may describe several parameters.
-When using constants you must know the string type and use it accordingly!
+v1.0.1 - Изменения в файле …/My4s/cf/Short.htm. В таблицу ID_DB добавлен новый тип констант.
+Константа должна определять свое значение; это может быть число, строка или JSON-строка, описывающая несколько параметров.
+При использовании констант необходимо учитывать тип данных и работать с ними соответствующим образом!
 
-v1.0.2 Changes in the file …/My4s/cf/METADATA.htm.
-The ID_DB table now supports filtering by type.
+v1.0.2 - Изменения в файле …/My4s/cf/METADATA.htm.
+Таблица ID_DB теперь поддерживает фильтрацию по типу.
 
-v1.0.3 Changes in the file …/My4s/js/Blob.js.
-Clients can now work with the database across different time zones. Clients can be located in different countries or in one country with multiple time zones.
-How do we store dates on the server? We do this: the server, irrespective of the time zone, is always tied to London’s zero time zone (winter only!). 
-And for each client we always compute the offset relative to London (timezoneOffset) and adjust the client date by this offset when recording dates on the server.
-When generating date-based reports, again using the offset, we obtain the report for the client’s time zone! By default the program is configured to operate in a single time zone.
-In the Blob.js module at the very beginning there is a variable: let timezoneOffset = 0; If you assign this variable the value 1, the program will work with multiple time zones! Attention!
-This constant cannot be changed during operation. It must be configured at the very start of implementing My4S!
-All releases from v1.0.1 through v1.0.3 are included in a single zip file My4S_v1.0.3.zip!
+v1.0.3 - Изменения в файле …/My4s/js/Blob.js.
+Теперь клиенты могут работать с базой данных, находясь в разных часовых поясах — будь то разные страны или одна страна, охватывающая несколько часовых поясов.
+Как даты хранятся на сервере? Сервер всегда привязан к нулевому часовому поясу (Лондон, только зимнее время!), независимо от его фактического местоположения.
+Для каждого клиента вычисляется смещение относительно Лондона (timezoneOffset); при записи дат на сервер дата клиента корректируется с учетом этого смещения.
+При формировании отчетов, основанных на датах, это смещение также используется для приведения данных к часовому поясу клиента! По умолчанию программа
+настроена на работу в одном часовом поясе. В самом начале модуля Blob.js находится переменная: `let timezoneOffset = 0;`.
+Если присвоить ей значение 1, программа перейдет в режим работы с несколькими часовыми поясами!
+Внимание!
+Эту константу нельзя изменять в процессе работы программы. Настройку необходимо выполнить в самом начале внедрения My4S!
+Все версии, от v1.0.1 до v1.0.3, включены в один ZIP-архив: My4S_v1.0.3.zip!
 
-v1.0.5 Changes in the files: DOCS_jrn.htm, DOCS_db.htm, All_db.js, All_dbdoc.js, print.js, Blob.js All_cfcf.js, All_dball.js, MyBase.json, MyDB.js Several minor bugs fixed.
-A new capability for preparing templates (layouts) using Excel.xlsx has appeared.
-Of course, a layout can also be prepared using HTML (by default in My4S this is simply a report on tabular parts created almost automatically,
-but this is not always sufficient). Complex report layouts are often required (for example, layouts like “Tax Invoice” and others).
-However, the time required to prepare such a layout using HTML will be many times longer than preparing such a report in Excel.
-Information on working with Excel can be found in Help.PDF in the New branch (Excel).
+v1.0.5 - Изменения в файлах: DOCS_jrn.htm, DOCS_db.htm, All_db.js, All_dbdoc.js, print.js, Blob.js, All_cfcf.js, All_dball.js, MyBase.json, MyDB.js. Исправлен ряд мелких ошибок.
+Появилась возможность подготовки шаблонов (макетов) с использованием Excel (.xlsx).
+Разумеется, макет можно подготовить и с помощью HTML (по умолчанию в My4S отчеты по табличным частям создаются практически автоматически,
+но этого не всегда достаточно). Часто требуются сложные макеты отчетов (например, «Счет-фактура» и тому подобное).
+Однако подготовка такого макета на HTML займет гораздо больше времени, чем создание аналогичного отчета в Excel.
+Информацию о работе с Excel можно найти в файле Help.PDF, в разделе «Excel».
 
-v1.0.6 Changes in the files: print.js, MyDB.js, MyMETADATA.js, MyComand.js, MySelect.js Several minor bugs fixed. PDF printing logic improved.
-_______________________________________________________________________________________
+v1.0.6 - Изменения в файлах: print.js, MyDB.js, MyMETADATA.js, MyComand.js, MySelect.js. Исправлен ряд мелких ошибок. Улучшена логика печати в формате PDF.
+___________________________________________________________________________________________________________________________________________
 
-Attention!! starting from version v1.0.7, new releases will be provided here - this will be a link to Google Drive.
+Внимание!! Начиная с версии v1.0.7, новые релизы будут доступны по ссылке на Google Диск.
 
-v1.0.7 This version will include the full My4S folder.
-If someone is just starting to work with the program, they can simply replace the My4S folder from this release!
-Others can only replace the Start4s.js, ..mydb\db\index.js, ..node_modules\MyPassw.js, ..mydb3\db\index.js files.
+v1.0.7 - В эту версию включена полная папка My4S.
+Если вы только начинаете работать с программой, вы можете просто заменить свою папку My4S на версию из этого релиза!
+Для тех, кто уже пользуется программой, достаточно заменить следующие файлы: Start4s.js, ..mydb\db\index.js, ..node_modules\MyPassw.js, ..mydb3\db\index.js.
+ ___________________________________________________________________________________________________________________________________________
 
-Google Drive link: 
-https://drive.google.com/file/d/1fNOAwCdPIUYRy0LNjfCsV4rSEcXA3yKv/view?usp=drive_link
+v1.0.8 - В этой версии улучшена работа с драйвером ODBC и значительно увеличена скорость.
+Поддерживается работа с Firebird. Подробности — в справке.
 
-_______________________________________________________________________________________
+В состав этой версии входит полная папка My4S.
+Если вы только начинаете работать с программой, вы можете просто заменить папку My4S на версию из этого выпуска!
 
-v1.0.8 This version has improved work with the ODBC driver and significantly increased speed
-Works with Firebird. Details in Helps.
+Для остальных пользователей достаточно заменить следующие файлы: Start4s.js, MySelect3.js, MyComand3.js, а также файлы в папке
+..node_modules\: MyDB.js, MyMETADATA.js, MyGetSelect.js.
 
-This version will include the full My4S folder.
-If someone is just starting to work with the program, they can simply replace the My4S folder from this release!
+___________________________________________________________________________________________________________________________________________
+___________________________________________________________________________________________________________________________________________
+Внимание!!
+Выполнен переход с Firebird 3.x на Firebird 5.x. Процесс резервного копирования и восстановления прошел успешно, без каких-либо проблем!
+Если вы только начинаете знакомство с проектом, пожалуйста, ознакомьтесь со справочной документацией. Если у вас уже есть наработки на базе Firebird 3,
+выполните резервное копирование, установите последнюю версию Firebird 5.x (https://www.firebirdsql.org/en/firebird-5-0-4/),
+а затем восстановите свои данные в Firebird 5.x — никаких сложностей возникнуть не должно! При установке версии v2.0.0
+будьте внимательны, чтобы случайно не перезаписать уже имеющиеся у вас данные!
+___________________________________________________________________________________________________________________________________________
+___________________________________________________________________________________________________________________________________________
 
-Others can only replace the files Start4s.js, MySelect3.js, MyComand3.js, ..node_modules\MyDB.js, ..node_modules\MyMETADATA.js,
-..node_modules\MyGetSelect.js.
 
-Google Drive link:
-https://drive.google.com/file/d/15W-iwHh5N94DRIn3PVMMcd8LpUsCgglQ/view?usp=drive_link
+v2.0.0 - В эту версию включена полная папка «My4S», которую можно получить из релиза v2.0.0. Добавлено множество новых функций, а также исправлены
+незначительные ошибки. Пожалуйста, ознакомьтесь со справочной документацией!
 
-_______________________________________________________________________________________
 

@@ -4,7 +4,7 @@
 - It is a freely distributed web application with open-source code.
 
 - **Server side:** Node.js (currently Windows only)  
-- **Database:** Firebird 3+  
+- **Database:** Firebird 3+. As of v2.0.0, we have switched to Firebird 5.x!
 - **Administration:** Firebird Editor Pro  
 
 My4S can be a great tool for small and medium-sized businesses, especially if you need a flexible and free ERP/CRM system.
@@ -193,6 +193,29 @@ Of course, programmers must first teach them this.
 You can learn more about creating reports in the Help_**.pdf file!
 
                                 Let's summarize what was written above.
+
+### The most interesting part: business opportunities
+On My4S, you can build:
+- SaaS systems for business.
+- Industry-specific ERPs.
+- CRM systems.
+- Warehouse management software.
+- Production management systems.
+- Specialized accounting solutions.
+
+And all of this without the need to build a technology core from scratch.
+
+### I would articulate the philosophy of My4S as follows:
+
+> My4S is a platform that enables you to build your own software products, rather than simply using those created by others.
+>
+> A free technological foundation for developers, entrepreneurs, and anyone looking to build their own information systems.
+>
+> Create. Develop. Use. Earn.
+
+And one more point: I would not position My4S as a competitor to 1C, SAP, or other ERP systems.
+Instead, I would position it as a platform for building alternatives to such systems.
+
 I understand that in some places the description may not be completely clear right away.
 But this description is enough for you to decide whether you want to continue exploring My4s or not. First, read the Help_**.pdf file.
 There are a lot of screens there. If you want to continue, then you first need to install the demo version and go through the description using specific examples.
