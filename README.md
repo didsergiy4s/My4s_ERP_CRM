@@ -229,7 +229,7 @@ Then many things will become clearer.
 - ߓĠ[Help4s_en.pdf](Help4s_en.pdf) — English description  
 - ߓĠ[Help4s_ua.pdf](Help4s_ua.pdf) — Ukrainian description  
 
-⚙️ The file `Distrib_My4s.zip` (available in [Releases](../../releases)) contains everything needed to build the program.  
+⚙️ The file `Distrib_My4s_v2.zip` (available in [Releases](../../releases)) contains everything needed to build the program.  
 Follow the instructions in the Help_**.pdf file.
 
 ---
