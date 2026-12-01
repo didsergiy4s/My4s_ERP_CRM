@@ -215,10 +215,15 @@ And all of this without the need to build a technology core from scratch.
 
 And one more point: I would not position My4S as a competitor to 1C, SAP, or other ERP systems.
 Instead, I would position it as a platform for building alternatives to such systems.
+My4S could become not just an application, but a foundation for creating other software products.
 
 I understand that in some places the description may not be completely clear right away.
 But this description is enough for you to decide whether you want to continue exploring My4s or not. First, read the Help_**.pdf file.
 There are a lot of screens there. If you want to continue, then you first need to install the demo version and go through the description using specific examples.
+The demo version includes pre-configured reference data, documents with predefined register movements, and other metadata. It is not intended to be a finished,
+production-ready product; rather, it was created to showcase the capabilities of My4S.
+You can create new metadata or edit existing items yourself, allowing you to truly experience how the system adapts to your needs.
+You don’t need to worry about how to write data to Firebird—the system handles that for you automatically!
 Then many things will become clearer.
 
 @  I express my deep gratitude to the developers of Node.js, Firebird databases, Firebird Editor Pro, Visual Studio Code!
