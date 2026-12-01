@@ -54,6 +54,6 @@ and then restore your data in Firebird 5.x — you shouldn't encounter any issue
 please be careful not to accidentally overwrite any data you already have!
 ___________________________________________________________________________________________________________________________________________
 
-v2.0.0 – This version includes the complete "My4S" folder, which can be obtained from the v2.0.0 release. Many new features have been added, and
-minor bugs have been fixed. Please refer to the documentation (Help4s_en.pdf) for a step-by-step guide on how to launch the demo version of the program!
-
+v2.0.0 – This version includes the complete "My4S" folder, as well as an "FB5" folder containing Firebird databases from the v2.0.0 release.
+Many new features have been added, and minor bugs have been fixed. Please refer to the documentation (Help4s_en.pdf) for step-by-step instructions
+on how to launch the demo version of the program!
