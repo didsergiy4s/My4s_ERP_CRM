@@ -56,3 +56,4 @@ ________________________________________________________________________________
 
 v2.0.0 – This version includes the complete "My4S" folder, which can be obtained from the v2.0.0 release. Many new features have been added, and
 minor bugs have been fixed. Please refer to the documentation (Help4s_en.pdf) for a step-by-step guide on how to launch the demo version of the program!
+
