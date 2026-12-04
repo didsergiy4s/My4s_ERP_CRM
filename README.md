@@ -2,6 +2,12 @@
 
 **My4S** – a configurator program for building web applications (ERP, CRM, etc).
 
+The program features a "Configurator" and an "Enterprise" module, designed to be operated primarily via the mouse;
+the keyboard is used mainly for entering the names of metadata elements and attributes.
+Modules are still written manually—though, in the age of artificial intelligence, it’s clear who will be handling at least the functions!
+My4s is a stack comprising HTML (browser), Node.js, and Firebird. The core logic for building an ERP/CRM system is already written
+for you—though I wouldn't be surprised if someone used it to build a messaging app! In short: the skeleton is already there—your job is to add the muscle!
+
 Don't just read about My4S — try it!
 
 Read README.md.
