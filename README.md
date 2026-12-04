@@ -79,7 +79,7 @@ Zero Cost: Powerful Enterprise-level tool, available as a free startup.
 ## And most importantly
 
 In most cases, you will use the program as a readyâ€‘made product (after configuring it in the configurator for your tasks).  
-However, the logic â€” mathematics and other calculations â€” you will write yourself in custom modules and functions (or maybe AI will help you í ½í¹‚).
+However, the logic â€” mathematics and other calculations â€” you will write yourself in custom modules and functions (or maybe AI will help you).
 
 ### How it works
 - In My4S, everything is done so that you do not have to think about how to properly integrate your own code into the program.
