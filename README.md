@@ -1,6 +1,15 @@
 ﻿# My4S
 
 **My4S** – a configurator program for building web applications (ERP, CRM, etc).
+
+Don't just read about My4S — try it!
+
+Read README.md.
+
+Open Help4s_en.pdf.
+
+Download the demo from Releases and try it yourself.
+
 - It is a freely distributed web application with open-source code.
 
 - **Server side:** Node.js (currently Windows only)  
