@@ -1,20 +1,37 @@
-﻿# My4S
+﻿My4S
 
-**My4S** – a configurator program for building web applications (ERP, CRM, etc).
+An open-source framework for building your own ERP, CRM, and other business applications.
 
-The program features a "Configurator" and an "Enterprise" module, designed to be operated primarily via the mouse;
-the keyboard is used mainly for entering the names of metadata elements and attributes.
-Modules are still written manually—though, in the age of artificial intelligence, it’s clear who will be handling at least the functions!
-My4s is a stack comprising HTML (browser), Node.js, and Firebird. The core logic for building an ERP/CRM system is already written
-for you—though I wouldn't be surprised if someone used it to build a messaging app! In short: the skeleton is already there—your job is to add the muscle!
+My4S consists of two main parts:
+
+Configurator — visually create and configure application metadata, directories, documents, registers, and other objects.
+Enterprise — the working environment where users interact with applications created using the Configurator.
+
+Both are designed primarily for mouse-driven interaction. The keyboard is mainly used to enter metadata names, attributes, and their values.
+
+The Technology
+
+HTML (Browser) + Node.js + Firebird
+
+Both the client and server are written in JavaScript.
+
+The core application logic is already implemented. You don't have to build the basic ERP/CRM infrastructure from scratch.
+
+Modules can be extended with your own JavaScript code. And in the age of AI, why not let AI assistants help write at least some of those functions?
+
+Who knows — someone might even build a messenger using My4S!
+
+The skeleton is already there. Your job is to build the muscles.
 
 Don't just read about My4S — try it!
+Read this README.
+Open Help4s_en.pdf — it contains detailed explanations and screenshots.
+Download the demo from GitHub Releases.
+Install it and experiment with the Configurator.
 
-Read README.md.
+The demo includes preconfigured objects, documents, and registers. You can modify existing objects or create your own and see how My4S works in practice.
 
-Open Help4s_en.pdf.
-
-Download the demo from Releases and try it yourself.
+Explore it first. Then decide whether My4S is right for you.
 
 - It is a freely distributed web application with open-source code.
 
