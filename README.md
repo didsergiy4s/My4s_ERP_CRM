@@ -228,7 +228,6 @@ You can learn more about creating reports in the Help_**.pdf file!
 
 ### The most interesting part: business opportunities
 On My4S, you can build:
-- SaaS systems for business.
 - Industry-specific ERPs.
 - CRM systems.
 - Warehouse management software.
